@@ -6,5 +6,10 @@ Estudiante: Luis Steeven Briceño Castillo
 
 ### Ejemplo: una computadora que utiliza Windows puede ejecutar una máquina virtual con Linux para probar programas o aprender a utilizar ese sistema operativo sin reemplazar Windows.
 ## 2. ¿Qué es Docker y para qué sirve?
+### 
 ## 3. ¿Qué es un contenedor en Docker?
 ## 4. ¿En qué situaciones se utiliza Docker?
+
+Referencias
+https://www.redhat.com/es/topics/virtualization/what-is-virtualization
+ https://www.icot.es/introduccion-alos-containers/
